@@ -1,0 +1,10 @@
+out/
+projects/**/*.mp4
+projects/**/*.mov
+projects/**/look*/
+*.raw.mp4
+node_modules/
+__pycache__/
+
+# Mixkit tracks: their licence forbids redistributing the files; kept locally only
+.claude/skills/video-shotcraft/assets/audio/bgm/*.mp3

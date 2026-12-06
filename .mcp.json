@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "effectcraft": {
+      "type": "stdio",
+      "command": "effectcraft-cli",
+      "args": ["mcp", "--gpu", "--autosave", "--automation-write-root", "/home/tunbudi06/Dokumen/ai-video/craftEditor"],
+      "env": {}
+    },
+    "filmcraft": {
+      "type": "stdio",
+      "command": "filmcraft-cli",
+      "args": ["mcp"],
+      "env": {}
+    }
+  }
+}
